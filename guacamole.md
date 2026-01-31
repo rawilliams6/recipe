@@ -1,9 +1,8 @@
-# Guacamole
 
+# Guacamole
 ## Ingredients
-* 2 ripe avocados
-* 1/2 red onion
-* 1 lime (juice)
+* avocado
+* lime
 * salt
-* 1 tomato
-* 1 tomato
+## Instructions
+* peel the avocados
